@@ -1,0 +1,144 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:40:52,303 [    INFO] Validating 111 files
+2026-12-13 05:41:04,075 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:04,578 [    INFO] [1/111] sub-MO9/sub-MO9_ses-20250924T002131.nwb: OK
+2026-12-13 05:41:04,843 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:05,368 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:05,816 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:05,925 [    INFO] [2/111] sub-MO9/sub-MO9_ses-20250924T011924_ecephys.nwb: 1 issue
+2026-12-13 05:41:06,004 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:06,301 [    INFO] [3/111] sub-MO14/sub-MO14_ses-20250924T002210.nwb: 1 issue
+2026-12-13 05:41:06,304 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:06,324 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:06,361 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:41:06,683 [    INFO] [4/111] sub-MO14/sub-MO14_ses-20250924T012008_ecephys.nwb: 1 issue
+2026-12-13 05:41:06,879 [    INFO] [5/111] sub-MO14/sub-MO14_ses-20250924T002209.nwb: 1 issue
+2026-12-13 05:41:07,143 [    INFO] [6/111] sub-MO14/sub-MO14_ses-20250924T012019_ecephys.nwb: 1 issue
+2026-12-13 05:41:07,168 [    INFO] [7/111] sub-PR1/sub-PR1_ses-20250924T002225.nwb: OK
+2026-12-13 05:41:07,170 [    INFO] [8/111] sub-MO14/sub-MO14_ses-20250924T012031_ecephys.nwb: 1 issue
+2026-12-13 05:41:07,184 [    INFO] [9/111] sub-MO14/sub-MO14_ses-20250924T002203.nwb: 1 issue
+2026-12-13 05:41:08,456 [    INFO] [10/111] sub-MO12/sub-MO12_ses-20250924T002150.nwb: 1 issue
+2026-12-13 05:41:09,131 [    INFO] [11/111] sub-MO12/sub-MO12_ses-20250924T011948_ecephys.nwb: 1 issue
+2026-12-13 05:41:09,222 [    INFO] [12/111] sub-MO12/sub-MO12_ses-20250924T002154.nwb: 1 issue
+2026-12-13 05:41:09,924 [    INFO] [13/111] sub-PR4/sub-PR4_ses-20250924T002230.nwb: OK
+2026-12-13 05:41:10,025 [    INFO] [14/111] sub-MO12/sub-MO12_ses-20250924T012141_ecephys.nwb: 1 issue
+2026-12-13 05:41:10,158 [    INFO] [15/111] sub-MO12/sub-MO12_ses-20250924T011952_ecephys.nwb: 1 issue
+2026-12-13 05:41:10,522 [    INFO] [16/111] sub-MO13/sub-MO13_ses-20250924T002204.nwb: 1 issue
+2026-12-13 05:41:10,523 [    INFO] [17/111] sub-MO13/sub-MO13_ses-20250924T012003_ecephys.nwb: 1 issue
+2026-12-13 05:41:11,666 [    INFO] [18/111] sub-MO13/sub-MO13_ses-20250924T012020_ecephys.nwb: 1 issue
+2026-12-13 05:41:12,005 [    INFO] [19/111] sub-MO13/sub-MO13_ses-20250924T002201.nwb: 2 issues
+2026-12-13 05:41:12,584 [    INFO] [20/111] sub-MO13/sub-MO13_ses-20250924T002157.nwb: 1 issue
+2026-12-13 05:41:12,626 [    INFO] [21/111] sub-MO13/sub-MO13_ses-20250924T012013_ecephys.nwb: 1 issue
+2026-12-13 05:41:13,227 [    INFO] [22/111] sub-PR7/sub-PR7_ses-20250924T002220.nwb: 2 issues
+2026-12-13 05:41:13,371 [    INFO] [23/111] sub-HO6/sub-HO6_ses-20250924T002106.nwb: 2 issues
+2026-12-13 05:41:13,446 [    INFO] [24/111] sub-PR3/sub-PR3_ses-20250924T002229.nwb: OK
+2026-12-13 05:41:13,479 [    INFO] [25/111] sub-PR5/sub-PR5_ses-20250924T002217.nwb: 2 issues
+2026-12-13 05:41:14,501 [    INFO] [26/111] sub-HO1/sub-HO1_ses-20250924T002125.nwb: 1 issue
+2026-12-13 05:41:14,909 [    INFO] [27/111] sub-HO1/sub-HO1_ses-20250924T011900_ecephys.nwb: OK
+2026-12-13 05:41:15,836 [    INFO] [28/111] sub-PR2/sub-PR2_ses-20250924T002227.nwb: OK
+2026-12-13 05:41:15,920 [    INFO] [29/111] sub-M2S1/sub-M2S1_ses-20250924T002251.nwb: 2 issues
+2026-12-13 05:41:15,922 [    INFO] [30/111] sub-M2S1/sub-M2S1_ses-20250924T012017_ecephys.nwb: 1 issue
+2026-12-13 05:41:16,205 [    INFO] [31/111] sub-HO4/sub-HO4_ses-20250924T011900_ecephys.nwb: OK
+2026-12-13 05:41:16,433 [    INFO] [32/111] sub-HO4/sub-HO4_ses-20250924T002126.nwb: 1 issue
+2026-12-13 05:41:16,511 [    INFO] [33/111] sub-MO5/sub-MO5_ses-20250924T002134.nwb: OK
+2026-12-13 05:41:17,483 [    INFO] [34/111] sub-MO5/sub-MO5_ses-20250924T011912_ecephys.nwb: 1 issue
+2026-12-13 05:41:17,973 [    INFO] [35/111] sub-MO6/sub-MO6_ses-20250924T011918_ecephys.nwb: 1 issue
+2026-12-13 05:41:18,490 [    INFO] [36/111] sub-MO6/sub-MO6_ses-20250924T002204.nwb: OK
+2026-12-13 05:41:18,765 [    INFO] [37/111] sub-MO2/sub-MO2_ses-20250924T002129.nwb: OK
+2026-12-13 05:41:19,210 [    INFO] [38/111] sub-MO2/sub-MO2_ses-20250924T011914_ecephys.nwb: 1 issue
+2026-12-13 05:41:19,436 [    INFO] [39/111] sub-HO5/sub-HO5_ses-20250924T002125.nwb: 2 issues
+2026-12-13 05:41:19,568 [    INFO] [40/111] sub-PR8/sub-PR8_ses-20250924T002221.nwb: 2 issues
+2026-12-13 05:41:19,920 [    INFO] [41/111] sub-M1S2/sub-M1S2_ses-20250924T002246.nwb: 2 issues
+2026-12-13 05:41:20,488 [    INFO] [42/111] sub-M1S2/sub-M1S2_ses-20250924T012049_ecephys.nwb: 1 issue
+2026-12-13 05:41:20,889 [    INFO] [43/111] sub-MO11/sub-MO11_ses-20250924T002141.nwb: 1 issue
+2026-12-13 05:41:21,580 [    INFO] [44/111] sub-MO11/sub-MO11_ses-20250924T011954_ecephys.nwb: 1 issue
+2026-12-13 05:41:21,829 [    INFO] [45/111] sub-MO11/sub-MO11_ses-20250924T011948_ecephys.nwb: 1 issue
+2026-12-13 05:41:22,112 [    INFO] [46/111] sub-MO11/sub-MO11_ses-20250924T002143.nwb: 1 issue
+2026-12-13 05:41:22,345 [    INFO] [47/111] sub-MO11/sub-MO11_ses-20250924T002148.nwb: 1 issue
+2026-12-13 05:41:22,870 [    INFO] [48/111] sub-MO11/sub-MO11_ses-20250924T012255_ecephys.nwb: 1 issue
+2026-12-13 05:41:23,617 [    INFO] [49/111] sub-M3S1/sub-M3S1_ses-20250924T012016_ecephys.nwb: 1 issue
+2026-12-13 05:41:23,660 [    INFO] [50/111] sub-M3S1/sub-M3S1_ses-20250924T002240.nwb: 2 issues
+2026-12-13 05:41:24,487 [    INFO] [51/111] sub-MO1/sub-MO1_ses-20250924T011912_ecephys.nwb: 1 issue
+2026-12-13 05:41:24,552 [    INFO] [52/111] sub-MO1/sub-MO1_ses-20250924T002133.nwb: OK
+2026-12-13 05:41:25,287 [    INFO] [53/111] sub-HO2/sub-HO2_ses-20250929T123538.nwb: 1 issue
+2026-12-13 05:41:25,337 [    INFO] [54/111] sub-HO2/sub-HO2_ses-20250912T144839_ecephys.nwb: OK
+2026-12-13 05:41:25,469 [    INFO] [55/111] sub-HO2/sub-HO2_ses-20250924T002113.nwb: 1 issue
+2026-12-13 05:41:25,972 [    INFO] [56/111] sub-HO2/sub-HO2_ses-20250926T121745.nwb: 1 issue
+2026-12-13 05:41:26,355 [    INFO] [57/111] sub-HO2/sub-HO2_ses-20250916T190927_obj-vm83mt.nwb: 1 issue
+2026-12-13 05:41:26,526 [    INFO] [58/111] sub-HO2/sub-HO2_ses-20250916T190936.nwb: 2 issues
+2026-12-13 05:41:27,310 [    INFO] [59/111] sub-HO2/sub-HO2_ses-20250916T190928_obj-86y47o.nwb: 1 issue
+2026-12-13 05:41:27,357 [    INFO] [60/111] sub-HO2/sub-HO2_ses-20250912T144835_obj-9jlzq1_ecephys.nwb: OK
+2026-12-13 05:41:28,624 [    INFO] [61/111] sub-HO2/sub-HO2_ses-20250912T144837_ecephys.nwb: OK
+2026-12-13 05:41:28,681 [    INFO] [62/111] sub-HO2/sub-HO2_ses-20250926T121249_ecephys.nwb: OK
+2026-12-13 05:41:28,683 [    INFO] [63/111] sub-HO2/sub-HO2_ses-20250926T121741.nwb: 2 issues
+2026-12-13 05:41:28,848 [    INFO] [64/111] sub-HO2/sub-HO2_ses-20250926T121245_ecephys.nwb: OK
+2026-12-13 05:41:29,328 [    INFO] [65/111] sub-HO2/sub-HO2_ses-20250926T121244_ecephys.nwb: OK
+2026-12-13 05:41:29,401 [    INFO] [66/111] sub-HO2/sub-HO2_ses-20250926T121250_ecephys.nwb: OK
+2026-12-13 05:41:30,156 [    INFO] [67/111] sub-HO2/sub-HO2_ses-20250916T190927_obj-1s1jcwl.nwb: 1 issue
+2026-12-13 05:41:30,653 [    INFO] [68/111] sub-HO2/sub-HO2_ses-20250912T144835_obj-77d92a_ecephys.nwb: OK
+2026-12-13 05:41:31,549 [    INFO] [69/111] sub-HO2/sub-HO2_ses-20250924T011901_ecephys.nwb: OK
+2026-12-13 05:41:31,630 [    INFO] [70/111] sub-HO2/sub-HO2_ses-20250929T123754.nwb: 1 issue
+2026-12-13 05:41:31,958 [    INFO] [71/111] sub-M1S1/sub-M1S1_ses-20250924T002231.nwb: 2 issues
+2026-12-13 05:41:32,151 [    INFO] [72/111] sub-M1S1/sub-M1S1_ses-20250924T011941_ecephys.nwb: 1 issue
+2026-12-13 05:41:32,327 [    INFO] [73/111] sub-M2S2/sub-M2S2_ses-20250924T002239.nwb: 2 issues
+2026-12-13 05:41:32,431 [    INFO] [74/111] sub-M2S2/sub-M2S2_ses-20250924T012057_ecephys.nwb: 1 issue
+2026-12-13 05:41:32,770 [    INFO] [75/111] sub-MO3/sub-MO3_ses-20250924T002128.nwb: OK
+2026-12-13 05:41:33,903 [    INFO] [76/111] sub-MO3/sub-MO3_ses-20250924T012158_ecephys.nwb: 1 issue
+2026-12-13 05:41:34,436 [    INFO] [77/111] sub-M3S2/sub-M3S2_ses-20250924T002246.nwb: 2 issues
+2026-12-13 05:41:34,636 [    INFO] [78/111] sub-MO7/sub-MO7_ses-20250924T002140.nwb: OK
+2026-12-13 05:41:35,119 [    INFO] [79/111] sub-M3S2/sub-M3S2_ses-20250924T012228_ecephys.nwb: 1 issue
+2026-12-13 05:41:35,242 [    INFO] [80/111] sub-MO7/sub-MO7_ses-20250924T011919_ecephys.nwb: 1 issue
+2026-12-13 05:41:35,400 [    INFO] [81/111] sub-MO10/sub-MO10_ses-20250924T011945_ecephys.nwb: 1 issue
+2026-12-13 05:41:35,490 [    INFO] [82/111] sub-MO10/sub-MO10_ses-20250924T002210.nwb: 1 issue
+2026-12-13 05:41:35,569 [    INFO] [83/111] sub-MO10/sub-MO10_ses-20250924T002156.nwb: 1 issue
+2026-12-13 05:41:36,781 [    INFO] [84/111] sub-MO10/sub-MO10_ses-20250924T002134.nwb: 1 issue
+2026-12-13 05:41:37,615 [    INFO] [85/111] sub-MO10/sub-MO10_ses-20250924T011950_ecephys.nwb: 1 issue
+2026-12-13 05:41:37,782 [    INFO] [86/111] sub-MO10/sub-MO10_ses-20250924T011941_ecephys.nwb: 1 issue
+2026-12-13 05:41:38,142 [    INFO] [87/111] sub-HO3/sub-HO3_ses-20250916T190930_obj-ikzmsj.nwb: 1 issue
+2026-12-13 05:41:38,382 [    INFO] [88/111] sub-HO3/sub-HO3_ses-20250926T121746.nwb: 2 issues
+2026-12-13 05:41:38,600 [    INFO] [89/111] sub-HO3/sub-HO3_ses-20250929T121914.nwb: 1 issue
+2026-12-13 05:41:38,743 [    INFO] [90/111] sub-HO3/sub-HO3_ses-20250912T144835_obj-1hc8buj_ecephys.nwb: OK
+2026-12-13 05:41:39,085 [    INFO] [91/111] sub-HO3/sub-HO3_ses-20250926T121741.nwb: 1 issue
+2026-12-13 05:41:39,523 [    INFO] [92/111] sub-HO3/sub-HO3_ses-20250916T190937.nwb: 2 issues
+2026-12-13 05:41:40,415 [    INFO] [93/111] sub-HO3/sub-HO3_ses-20250912T150817_ecephys.nwb: OK
+2026-12-13 05:41:40,899 [    INFO] [94/111] sub-HO3/sub-HO3_ses-20250916T190930_obj-2sqh9d.nwb: 1 issue
+2026-12-13 05:41:41,159 [    INFO] [95/111] sub-HO3/sub-HO3_ses-20250926T121253_ecephys.nwb: OK
+2026-12-13 05:41:41,603 [    INFO] [96/111] sub-HO3/sub-HO3_ses-20250926T121259_ecephys.nwb: OK
+2026-12-13 05:41:41,696 [    INFO] [97/111] sub-HO3/sub-HO3_ses-20250924T011903_ecephys.nwb: OK
+2026-12-13 05:41:42,093 [    INFO] [98/111] sub-HO3/sub-HO3_ses-20250912T144841_ecephys.nwb: OK
+2026-12-13 05:41:42,268 [    INFO] [99/111] sub-HO3/sub-HO3_ses-20250929T124246_ecephys.nwb: OK
+2026-12-13 05:41:42,535 [    INFO] [100/111] sub-HO3/sub-HO3_ses-20250926T121244_ecephys.nwb: OK
+2026-12-13 05:41:43,181 [    INFO] [101/111] sub-HO3/sub-HO3_ses-20250924T002116.nwb: 1 issue
+2026-12-13 05:41:43,571 [    INFO] [102/111] sub-HO3/sub-HO3_ses-20250916T190928.nwb: 1 issue
+2026-12-13 05:41:43,824 [    INFO] [103/111] sub-HO3/sub-HO3_ses-20250926T121744.nwb: 1 issue
+2026-12-13 05:41:44,665 [    INFO] [104/111] sub-HO3/sub-HO3_ses-20250912T144846_ecephys.nwb: OK
+2026-12-13 05:41:44,670 [    INFO] [105/111] sub-HO7/sub-HO7_ses-20250924T002328.nwb: 2 issues
+2026-12-13 05:41:44,993 [    INFO] [106/111] sub-MO4/sub-MO4_ses-20250924T011915_ecephys.nwb: 1 issue
+2026-12-13 05:41:45,051 [    INFO] [107/111] sub-MO4/sub-MO4_ses-20250924T002117.nwb: OK
+2026-12-13 05:41:45,094 [    INFO] [108/111] sub-HO8/sub-HO8_ses-20250924T002134.nwb: 2 issues
+2026-12-13 05:41:45,597 [    INFO] [109/111] sub-PR6/sub-PR6_ses-20250924T002213.nwb: 2 issues
+2026-12-13 05:41:45,746 [    INFO] [110/111] sub-MO8/sub-MO8_ses-20250924T002130.nwb: OK
+2026-12-13 05:41:45,933 [    INFO] [111/111] sub-MO8/sub-MO8_ses-20250924T011920_ecephys.nwb: 1 issue
+2026-12-13 05:41:47,096 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 208
+By severity:
+  ERROR: 19
+  WARNING: 78
+  INFO: 111
+By validator:
+  dandi: 111
+  nwbinspector: 97
+By standard:
+  DANDI-LAYOUT: 111
+  N/A: 97
+2026-12-13 05:41:47,096 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.40.49Z-4081.log
+2026-12-13 05:41:47,855 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.41.47Z-29489.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
